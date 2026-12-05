@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>urn:uuid:60fcec81-1a25-59cc-88a6-c692eb1b80be</id>
+  <title>All Items — Feeds</title>
+  <updated>2026-12-05T02:24:01.000Z</updated>
+  <author>
+    <name>Feeds</name>
+  </author>
+  <generator uri="https://github.com/llun/feeds">FeedsFetcher</generator>
+  <link rel="self" type="application/atom+xml" href="https://feed.osowoso.org/feeds/all.xml"/>
+  <link rel="alternate" type="text/html" href="https://feed.osowoso.org/"/>
+  <subtitle>All distinct items currently stored by the app</subtitle>
+  <icon>https://feed.osowoso.org/favicon.ico</icon>
+  <entry>
+    <id>urn:uuid:ba953656-1805-5d23-9add-6c0f3797d150</id>
+    <title>SmartOS 20261204</title>
+    <updated>2026-12-05T02:24:01.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-05T02:24:01.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/smartos"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/smartos.png" alt="SmartOS" /&gt;
+&lt;p&gt;SmartOS is an open-source UNIX-like operating system based on illumos, a community fork of OpenSolaris. It features four technologies - ZFS (a combined file system and logical volume manager), DTrace (a dynamic tracing framework for troubleshooting kernel and application problems), Zones (a lightweight virtualisation solution), KVM and bhyve (two full virtualisation solutions for running a variety of guest operating systems, including Linux, Windows, BSD and Plan9). SmartOS is designed to be particularly suitable for building clouds and generating appliances.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.tritondatacenter.com/smartos"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://us-central.manta.mnx.io/Joyent_Dev/public/SmartOS/20261204T212217Z/smartos-20261204T212217Z.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/smartos"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:48d41391-d10f-5b66-8bf1-15394a965869</id>
+    <title>XBian 2026.12.04</title>
+    <updated>2026-12-04T19:56:48.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-04T19:56:48.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/xbian"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/xbian.png" alt="XBian" /&gt;
+&lt;p&gt;XBian is a small, fast and lightweight media centre Linux distribution for the Raspberry Pi range of single-board computers. It is based on a minimal Debian and it boots into a customised Kodi media centre. Besides the standard Kodi configuration module, Xbian provides a custom application for configuring services, package installations, updates, system backups, and user interface preferences. The distribution uses the Btrfs filesystem.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://xbian.org/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://sourceforge.net/projects/xbian/files/release/XBian_2026.12.04_rpi5.img.gz"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/xbian"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:14349f13-bc16-5d7b-aad1-2e618cf82061</id>
+    <title>VoidStation 20261204</title>
+    <updated>2026-12-04T18:45:04.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-04T18:45:04.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/voidstation"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/voidstation.png" alt="VoidStation" /&gt;
+&lt;p&gt;VoidStation is a media center Linux distribution based on Void. It features the Openbox window manager customised to present available applications as large tiles, so that they can be viewed easily and launched from a distance by a remote device, such as gamepads, remote controls, mice, keyboard, game console controllers, USB pads and joysticks. The user interface is configured to open an on-screen keyboard for every input field. Additional applications, games, gaming platforms and streaming services can be added using the included AppCenter. VoidStation also comes with pre-configured themes, adjustable scaling and resolution options, and support for a number of European and Asian languages.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://voidstation.de/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://sourceforge.net/projects/voidstation/files/2026.12/voidstation-2026.12-20261204.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/voidstation"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:032f458d-e95b-58fe-936b-879528383ad8</id>
+    <title>Devario 2026.12.04</title>
+    <updated>2026-12-04T17:44:01.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-04T17:44:01.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/devario"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/devario.png" alt="Devario" /&gt;
+&lt;p&gt;Devario OS is an independent Linux distribution with Arch Linux package ecosystem compatibility. Its principal components include Aqueous tiling Wayland compositor, Pearl desktop shell and Shelly package manager. The project maintains its own system integration, signed package repositories, Linux kernel, desktop defaults, installer and release validation. The live and installed systems use Devario repositories by default; Arch repositories are not included in the default configuration. Devario OS is built by Seafoam Labs and is intended for general desktop use.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.seafoam-labs.org/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://cdn77.seafoam-labs.org/iso/devario-2026.12.04-x86_64.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/devario"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:1e9c3784-1666-5274-ae6a-b46af95753dc</id>
+    <title>umbrelOS 2.1.0-beta3</title>
+    <updated>2026-12-04T16:44:27.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-04T16:44:27.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/umbrelos"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/umbrelos.png" alt="umbrelOS" /&gt;
+&lt;p&gt;umbrelOS is a Debian-based Linux distribution for home servers. It is available for standard 64-bit and Raspberry Pi computers. The distribution features a web-based user interface and an online app store with a large range of applications, anything from web hosting, productivity and finance to media streaming, networking, automation, artificial intelligence, development and Bitcoin mining. umbrelOS is developed by the US-based Umbrel, Inc., which also sells palm-sized personal home computers with up to 4 terabytes of storage.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://umbrel.com/umbrelos"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://download.umbrel.com/release/2.1.0-beta.3/umbrelos-amd64-usb-installer.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/umbrelos"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:e183c221-6e22-598a-9f55-9d201aaff755</id>
+    <title>Noid 20261204</title>
+    <updated>2026-12-04T15:43:41.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-04T15:43:41.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/noid"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/noid.png" alt="Noid" /&gt;
+&lt;p&gt;Noid Linux is a Void-based minimalist Linux distribution with Xfce as the preferred desktop. It includes a long-term supported Linux kernel, the Calamares system installer, the Brave web browser, support for Flatpak packages, and a custom Welcome screen. The project also provides its own repository for Void's XBPS packages with additional software.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://sourceforge.net/projects/noid-linux/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://sourceforge.net/projects/noid-linux/files/noid-live-weekly-20261204/noid-live-x86_64-20261204-kde-runit.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/noid"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:a0e0456b-c441-55c4-b2a6-696b01137248</id>
+    <title>Shanios 2026.12.04</title>
+    <updated>2026-12-04T14:31:53.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-04T14:31:53.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/shanios"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/shanios.png" alt="Shanios" /&gt;
+&lt;p&gt;Shanios is an immutable desktop Linux distribution based on Arch Linux. It provides optimised builds of the GNOME and KDE Plasma desktop environments. Like most immutable Linux systems, Shanios features rollbacks for instant system recovery, atomic updates through a custom deployment tool called shani-deploy, and Flatpak integration. The distribution's other main features include a blue-green deployment strategy using Btrfs subvolumes, preservation of system integrity with a read-only root partition, and enhanced security through AppArmor profiles, firewalld configurations, and full-disk encryption.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://shani.dev/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://sourceforge.net/projects/shanios/files/niri/20261204/signed_shanios-niri-2026.12.04-x86_64.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/shanios"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:83d94686-e9ee-51bf-b8b0-13a026c0f3e6</id>
+    <title>Ventoy 1.1.19</title>
+    <updated>2026-12-04T13:25:54.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-04T13:25:54.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/ventoy"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/ventoy.png" alt="Ventoy" /&gt;
+&lt;p&gt;Ventoy LiveCD is a minimalist, single-purpose live CD designed to install the Ventoy application on Windows system. It is based on Porteus Kiosk and uses the Openbox window manager. It can be useful in cases where the standard installation of Ventoy on Windows fails due to Windows-specific restrictions on some low-level operations. Ventoy, an open-source application that facilitates the creation of bootable USB drives from ISO, WIM, IMG, VHD(x) and EFI files, is a useful utility for those who frequently install or test Linux distributions or other open-source operating systems.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.ventoy.net/en/doc_livecd.html"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://github.com/ventoy/Ventoy/releases/download/v1.1.19/ventoy-1.1.19-livecd.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/ventoy"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:803b1f6b-5c7d-58c8-8a02-f0ad3211fe43</id>
+    <title>MODICIA 7.3.6</title>
+    <updated>2026-12-04T10:40:40.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-04T10:40:40.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/modicia"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/modicia.png" alt="MODICIA" /&gt;
+&lt;p&gt;MODICIA O.S. is a Linux multimedia distribution designed primarily for musicians, graphic designers and video makers. It is based on Debian's "stable" branch, but uses the Cinnamon desktop and a recent Linux kernel. MODICIA O.S. comes with a set of carefully-selected, open-source multimedia software and tools, such as Audacity (audio editor), Brasero (disc-burning utility), Cheese (webcam application), Curlew (multimedia converter), GIMP (graphics editor), HandBrake (video transcoder), Kdenlive (video editor), MediaInfo (tool that provides technical data about media files), mpv (media player), Peek (animated GIF recorder), RawTherapee (photo processor), XnView (image viewer), and many others. The distribution also integrates the OnlyOffice software suite for general office tasks.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.modiciaos.cloud/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://sourceforge.net/projects/modicia-o-s/files/MODICIA-O.S.Caravaggio-7.3.6-Rolling-amd64.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/modicia"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:ff149b08-5b10-5d30-8147-503aac395c1f</id>
+    <title>SliTaz 5.1-rc1</title>
+    <updated>2026-12-04T09:32:00.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-04T09:32:00.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/slitaz"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/slitaz.png" alt="SliTaz" /&gt;
+&lt;p&gt;SliTaz GNU/Linux is a mini distribution and live CD designed to run speedily on hardware with minimal of RAM. SliTaz uses BusyBox, a recent Linux kernel and GNU software. It boots with Syslinux and provides more 5,000 packages which include: the lighttpd web server, SQLite database, rescue tools, IRC client, SSH client and server powered by Dropbear, X window system, a custom desktop called Cocon, gFTP, Geany IDE, Mozilla Firefox, AlsaPlayer, GParted, a sound file editor and more. The SliTaz ISO image fits on a less than 50MB media and requires little hard disk space.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.slitaz.org/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://mirror.slitaz.org/x86_64/cooking/iso/slitaz-5.1-rc1-core-x86_64.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/slitaz"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:e62b41d4-380a-5b5c-abe0-6a5cc762bb01</id>
+    <title>Alpine 3.25.0</title>
+    <updated>2026-12-04T05:37:43.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-04T05:37:43.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/alpine"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/alpine.png" alt="Alpine" /&gt;
+&lt;p&gt;Alpine Linux is a community developed operating system designed for routers, firewalls, VPNs, VoIP boxes, containers, and servers. It was designed with security in mind; it has proactive security features like PaX and SSP that prevent security holes in the software to be exploited. The C library used is musl and the base tools are all in BusyBox. Those are normally found in embedded systems and are smaller than the tools found in GNU/Linux systems.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.alpinelinux.org/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-extended-3.25.0-x86_64.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/alpine"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:5f9008cc-d827-5d16-8728-713eb90122bd</id>
+    <title>Bluestar 7.3.6</title>
+    <updated>2026-12-04T04:34:59.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-04T04:34:59.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/bluestar"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/bluestar.png" alt="Bluestar" /&gt;
+&lt;p&gt;Bluestar Linux is a GNU/Linux distribution that is based on Arch Linux. The Bluestar distribution features up to date packages, a full range of desktop and multimedia software in the default installation and a live desktop DVD.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://sourceforge.net/projects/bluestarlinux/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://sourceforge.net/projects/bluestarlinux/files/distro/bslx-plasma-7.3.6-1-2026.12.03-x86_64.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/bluestar"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+</feed>
