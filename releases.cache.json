@@ -1,0 +1,17 @@
+{
+  "homepages": {
+    "alpine": "https://www.alpinelinux.org/",
+    "bluestar": "https://sourceforge.net/projects/bluestarlinux/",
+    "devario": "https://www.seafoam-labs.org/",
+    "modicia": "https://www.modiciaos.cloud/",
+    "noid": "https://sourceforge.net/projects/noid-linux/",
+    "shanios": "https://shani.dev/",
+    "slitaz": "https://www.slitaz.org/",
+    "smartos": "https://www.tritondatacenter.com/smartos",
+    "umbrelos": "https://umbrel.com/umbrelos",
+    "ventoy": "https://www.ventoy.net/en/doc_livecd.html",
+    "voidstation": "https://voidstation.de/",
+    "xbian": "https://xbian.org/"
+  },
+  "updated": "2026-12-05T05:37:12+00:00"
+}
