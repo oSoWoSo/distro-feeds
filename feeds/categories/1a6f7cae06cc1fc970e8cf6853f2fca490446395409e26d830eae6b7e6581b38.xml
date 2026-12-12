@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>urn:uuid:74eb1bff-5f01-5348-b735-10ba193f7e3e</id>
+  <title>Releases — Feeds</title>
+  <updated>2026-12-11T20:46:06.000Z</updated>
+  <author>
+    <name>Feeds</name>
+  </author>
+  <generator uri="https://github.com/llun/feeds">FeedsFetcher</generator>
+  <link rel="self" type="application/atom+xml" href="https://feed.osowoso.org/feeds/categories/1a6f7cae06cc1fc970e8cf6853f2fca490446395409e26d830eae6b7e6581b38.xml"/>
+  <link rel="alternate" type="text/html" href="https://feed.osowoso.org/"/>
+  <subtitle>Distinct stored items belonging to Releases</subtitle>
+  <icon>https://feed.osowoso.org/favicon.ico</icon>
+  <entry>
+    <id>urn:uuid:bd163047-9b4e-55b2-9324-e010ae10b773</id>
+    <title>Ankora 5.0.2</title>
+    <updated>2026-12-11T20:46:06.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-11T20:46:06.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/ankora"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/ankora.png" alt="Ankora" /&gt;
+&lt;p&gt;Ankora Linux is a Turkish desktop Linux distribution based on Devuan. Minimalist in nature, it features a custom desktop environment called AyazDE, built with Rust and WebKitGTK. The distribution's features include Ankora AI Assistant (using either a local Ollama model or a model from Gemini, OpenAI, Groq or OpenRouter cloud providers), Software Store with support for Flatpak packages, Calamares system installer, and support for Türkiye's Ministry of National Education school certification.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://ankora-linux.github.io/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.0.2/ankora-linux-5.0.2-ayaz-amd64.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/ankora"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:edac5eb5-f85b-5d1f-9cab-146ab2fb6f6d</id>
+    <title>Grml 2026.12</title>
+    <updated>2026-12-11T09:36:30.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-11T09:36:30.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/grml"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/grml.png" alt="Grml" /&gt;
+&lt;p&gt;Grml is a bootable CD (live CD) based on Debian GNU/Linux. It includes a collection of GNU/Linux software especially for users of text tools and system administrators. It also provides automatic hardware detection. Grml can be used as a rescue system, for analysing systems and networks, or as a working environment. Due to on-the-fly decompression, Grml includes about 2 GB of software and documentation on the CD.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.grml.org/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://download.grml.org/grml-full-2026.12-amd64.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/grml"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:d2d5dad0-51e8-54f8-b820-6bf49be3679b</id>
+    <title>Accessible-Coconut 26.04.1-beta</title>
+    <updated>2026-12-10T17:04:36.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-10T17:04:36.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/ac"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/ac.png" alt="Accessible-Coconut" /&gt;
+&lt;p&gt;Accessible-Coconut (AC) is a community driven GNU/Linux distribution which is completely accessible for persons with visual impairments. It is derived from Ubuntu MATE. The project's goal is to develop an eyes-free desktop environment. Some of the features of the distribution include screen reader, print reading, six-key input, accessible audio and video editing solutions, ebook speaker, screen magnification facilities, and accessible disk management solutions, among various others.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://zendalona.com/accessible-coconut/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://sourceforge.net/projects/accessible-coconut/files/Accessible-Coconut-26.04-beta/Accessible-Coconut-26.04.1-beta-amd64.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/ac"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:2e5b83b2-c67a-555e-9a18-25888829b9d9</id>
+    <title>StartOS 0.4.3</title>
+    <updated>2026-12-10T16:01:17.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-10T16:01:17.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/startos"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/startos.png" alt="StartOS" /&gt;
+&lt;p&gt;StartOS is a Debian-based Linux distribution optimised for personal servers. It facilitates the discovery, installation, network configuration, service configuration, data backup, dependency management and health monitoring of self-hosted software services. After installation, the distribution boots into a Firefox browser with several services pre-installed and others, including various Bitcoin, communication, data and artificial intelligence services available from the project's online marketplace. The server can be accessed locally or from anywhere in the world via Tor network's Onion service. The distribution is developed by Start9 Labs, Inc.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/Start9Labs/start-os"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://startos-images.nyc3.cdn.digitaloceanspaces.com/v0.4.3/startos-0.4.3-3b46d63_x86_64-nonfree.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/startos"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:49330b3c-ee62-56af-90a3-856c9453bd80</id>
+    <title>Linux Q83 13.19</title>
+    <updated>2026-12-10T13:50:54.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-10T13:50:54.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/q83"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/q83.png" alt="Linux Q83" /&gt;
+&lt;p&gt;Linux Q83 is a desktop Linux distribution based on Debian's "Stable" branch. Depending on the edition, it comes either with the Cinnamon desktop environment (a fork of GNOME created by Linux Mint), or COSMIC (a modern graphical desktop interface written in the Rust programming language, developed by System76). The distribution is available for Raspberry Pi and Radxa Orion O6 single-board computers, as well as standard desktops and workstations. Linux Q83 also comes with its own lightweight and resource-efficient web browser called W3.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://linux-q83.sourceforge.net/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://sourceforge.net/projects/linux-q83/files/q83-kopernik-13.19-live-cinnamon-desktop-amd64.hybrid.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/q83"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:8f6346c6-ab76-5d9a-b556-11eea84943b4</id>
+    <title>BunsenLabs Carbon-2rc1</title>
+    <updated>2026-12-10T12:45:31.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-10T12:45:31.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/bunsenlabs"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/bunsenlabs.png" alt="BunsenLabs" /&gt;
+&lt;p&gt;BunsenLabs Linux is a distribution offering a light-weight and easily customizable Openbox desktop. The BunsenLabs distribution is based on Debian's Stable branch and is a community continuation of the CrunchBang Linux distribution.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.bunsenlabs.org/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://sourceforge.net/projects/bunsenlabs-releases/files/isos/carbon-2rc1-261210-amd64.hybrid.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/bunsenlabs"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:b0518e78-0853-505c-8bf4-0e92779b183e</id>
+    <title>matrixOS 20261207</title>
+    <updated>2026-12-10T11:36:48.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-10T11:36:48.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/matrixos"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/matrixos.png" alt="matrixOS" /&gt;
+&lt;p&gt;matrixOS is a Gentoo-based, immutable and gaming-friendly Linux distribution for desktops and servers. It is distributed in two file formats - IMG for flashing external storage devices, and QCOW2 for use in virtual machines. The desktop variants offer a choice of COSMIC and GNOME desktops, both in their vanilla forms. Additional software can be installed using flatpak or snap packages. While the project's primary goal is to provide a stable system with atomic upgrades and rollback options, the distribution also aims to be gaming-friendly, with optimisations for NVIDIA and AMD GPUs and inclusion of Steam and Lutris gaming platforms.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/lxnay/matrixos"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://images.matrixos.org/matrixos_amd64_dev_cosmic-20261207.img.xz"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/matrixos"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:5b9ef8a9-7d71-5f12-9be5-a131fcb95758</id>
+    <title>NagisinnraLinux 1.1.3</title>
+    <updated>2026-12-10T09:27:12.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-10T09:27:12.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/nagisinnra"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/nagisinnra.png" alt="NagisinnraLinux" /&gt;
+&lt;p&gt;NagisinnraLinux is a Japanese Linux distribution based on Debian's "Stable" branch. Featuring a lightweight Xfce desktop, it is specifically designed to revive older hardware and provide a snappy and minimal, yet fully functional desktop environment for daily use. The distribution's main features include out-of-the-box support for the Japanese language, advanced memory optimisation, use of zram compression to guarantee smooth multitasking, and removal of unnecessary and redundant services to maximise battery life and CPU responsiveness.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://nagisinnra.f5.si/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://sourceforge.net/projects/nagisinnralinux/files/NagisinnraLinux-v1.1.3.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/nagisinnra"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:27a9dbbc-3527-58e3-9c31-669ebb4df1b0</id>
+    <title>Security Onion 3.5.0</title>
+    <updated>2026-12-10T01:31:33.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-10T01:31:33.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/securityonion"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/securityonion.png" alt="Security Onion" /&gt;
+&lt;p&gt;Security Onion is a specialist, security-oriented Linux distribution based on Oracle Linux. It is a free and open platform for threat hunting, enterprise security monitoring and log management. It includes custom interfaces for alerting, dashboards, hunting, PCAP, detections and case management. It also includes other tools, such as osquery (a tool for exploring and monitoring operating system data with SQL queries), CyberChef (a web application for encryption, encoding, compression and data analysis), Elasticsearch (a data search engine), Logstash (a data collection and processing engine), Kibana (a data visualization plugin for Elasticsearch), Suricata (an intrusion detection and prevention system) and Zeek (a software network analysis framework).&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://securityonionsolutions.com/software"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://download.securityonion.net/file/securityonion/securityonion-3.5.0-20261208.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/securityonion"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:f4409c67-51d2-58a5-8fff-9a61a342c8ca</id>
+    <title>Talos 1.14.8</title>
+    <updated>2026-12-09T15:32:39.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-09T15:32:39.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/talos"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/talos.png" alt="Talos" /&gt;
+&lt;p&gt;Talos is a specialist Linux-based operating system for running Kubernetes, an open-source system for automating deployment, scaling and management of containerised applications. Minimal, immutable and hardened, it does not offer any shell or interactive console; instead, all system management is done via remote Application Programming Interface (API) calls, where messages sent from a client application are protected with mutual Transport Layer Security TLS (mTLS) authentication. Talos also delivers atomic updates, thus maintaining the Linux and Kubernetes versions up-to-date. Talos is developed in the USA by Sidero Labs, Inc.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.talos.dev/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://github.com/siderolabs/talos/releases/download/v1.14.8/metal-amd64.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/talos"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:b08076ed-f0ef-5867-9f8d-add0432e765d</id>
+    <title>Zorin 18.2</title>
+    <updated>2026-12-09T14:22:01.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-09T14:22:01.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/zorin"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/zorin.png" alt="Zorin" /&gt;
+&lt;p&gt;Zorin OS is an Ubuntu-based Linux distribution designed especially for newcomers to Linux. It has a Windows-like graphical user interface and many programs similar to those found in Windows. Zorin OS also comes with an application that lets users run many Windows programs. The distribution's ultimate goal is to provide a Linux alternative to Windows and let Windows users enjoy all the features of Linux without complications.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://zorin.com/os/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distro.ibiblio.org/zorinos/18/Zorin-OS-18.2-Core-64-bit.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/zorin"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:b9843b8f-3691-5fbc-9f94-c3b61a3d41c8</id>
+    <title>Clonezilla 3.3.5-7</title>
+    <updated>2026-12-09T04:32:40.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-09T04:32:40.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/clonezilla"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/clonezilla.png" alt="Clonezilla" /&gt;
+&lt;p&gt;Clonezilla Live is a Debian-based live CD containing Clonezilla, a partition and disk cloning software similar to Norton Ghost. It saves and restores only used blocks in hard drive. With Clonezilla, one can clone a 5 GB system to 40 clients in about 10 minutes.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://clonezilla.org/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://sourceforge.net/projects/clonezilla/files/clonezilla_live_stable/3.3.5-7/clonezilla-live-3.3.5-7-amd64.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/clonezilla"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+</feed>
