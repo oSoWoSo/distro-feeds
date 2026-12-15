@@ -61,7 +61,7 @@ jobs:
     steps:
 
       - name: Run Action
-        uses: llun/feeds@5.0.0
+        uses: llun/feeds@5.0.1
         env:
           NEXT_TELEMETRY_DISABLED: 1
         with:
