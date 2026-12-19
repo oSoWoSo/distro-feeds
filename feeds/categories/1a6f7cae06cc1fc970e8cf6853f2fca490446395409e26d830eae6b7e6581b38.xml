@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>urn:uuid:74eb1bff-5f01-5348-b735-10ba193f7e3e</id>
+  <title>Releases — Feeds</title>
+  <updated>2026-12-18T20:00:42.000Z</updated>
+  <author>
+    <name>Feeds</name>
+  </author>
+  <generator uri="https://github.com/llun/feeds">FeedsFetcher</generator>
+  <link rel="self" type="application/atom+xml" href="https://feed.osowoso.org/feeds/categories/1a6f7cae06cc1fc970e8cf6853f2fca490446395409e26d830eae6b7e6581b38.xml"/>
+  <link rel="alternate" type="text/html" href="https://feed.osowoso.org/"/>
+  <subtitle>Distinct stored items belonging to Releases</subtitle>
+  <icon>https://feed.osowoso.org/favicon.ico</icon>
+  <entry>
+    <id>urn:uuid:b0e1567f-8285-5fcc-80f4-ef88755546b5</id>
+    <title>XCP-ng 9.0-alpha</title>
+    <updated>2026-12-18T20:00:42.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-18T20:00:42.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/xcpng"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/xcpng.png" alt="XCP-ng" /&gt;
+&lt;p&gt;XCP-ng is a CentOS-based Linux server distribution designed to be a high-performance enterprise-level virtualization platform that uses Xen, a free and open-source hypervisor that allows multiple computer operating systems to execute on the same computer hardware concurrently. XCP-ng stands for Xen Cloud Platform - next generation, it is the modern successor to XCP, initially created as an open-source version of Citrix XenServer back in 2010. XCP-ng is a secure platform to run any kind of virtualization workload, while being managed by a central administration console called Xen Orchestra (XO).&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://xcp-ng.org/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://mirrors.xcp-ng.org/isos/9.0/xcp-ng-9.0-alpha.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/xcpng"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:034f24c4-f93d-5e47-bdcb-a1dd7b20ec54</id>
+    <title>Nura 26.12</title>
+    <updated>2026-12-18T18:56:58.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-18T18:56:58.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/nura"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/nura.png" alt="Nura" /&gt;
+&lt;p&gt;Nura (previously postmarketOS) is an Alpine-based Linux distribution for mobile devices and desktop computers. The project offers several mobile interfaces - including GNOME Mobile, Phosh, Plasma Mobile and Simple X Mobile (Sxmo). The distribution also offers a range of popular desktop environments, window managers and Wayland compositors for x86_64 and AArch64 computers, such as COSMIC, GNOME, KDE Plasma and Sway. The project aims to provide long-term support for a range of mobile devices, key among them the Librem 5 and the PinePhone, though others, traditionally Android devices, are also supported.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://nura.eco/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://images.nura.eco/bpo/v26.12/generic-x86_64/gnome/20261218-1259/20261218-1259-nura-v26.12-gnome-generic-x86_64-lts.img.xz"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/nura"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:1e9c3784-1666-5274-ae6a-b46af95753dc</id>
+    <title>umbrelOS 2.1.1</title>
+    <updated>2026-12-18T16:08:50.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-18T16:08:50.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/umbrelos"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/umbrelos.png" alt="umbrelOS" /&gt;
+&lt;p&gt;umbrelOS is a Debian-based Linux distribution for home servers. It is available for standard 64-bit and Raspberry Pi computers. The distribution features a web-based user interface and an online app store with a large range of applications, anything from web hosting, productivity and finance to media streaming, networking, automation, artificial intelligence, development and Bitcoin mining. umbrelOS is developed by the US-based Umbrel, Inc., which also sells palm-sized personal home computers with up to 4 terabytes of storage.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://umbrel.com/umbrelos"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://download.umbrel.com/release/2.1.1/umbrelos-amd64-usb-installer.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/umbrelos"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:3cbce797-ecbb-5e6f-9971-a6a3ca478099</id>
+    <title>IPFire 2.29-core207</title>
+    <updated>2026-12-18T13:01:44.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-18T13:01:44.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/ipfire"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/ipfire.png" alt="IPFire" /&gt;
+&lt;p&gt;IPFire is a Linux distribution that focuses on easy setup, good handling and high level of security. It is operated via an intuitive web-based interface which offers many configuration options for beginning and experienced system administrators. IPFire is maintained by developers who are concerned about security and who update the product regularly to keep it secure. IPFire ships with a custom package manager called Pakfire and the system can be expanded with various add-ons.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.ipfire.org/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://downloads.ipfire.org/releases/ipfire-2.x/2.29-core207/ipfire-2.29-core207-x86_64.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/ipfire"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:782a0cab-5772-5806-a7af-fb3ca4240033</id>
+    <title>LCOS 1.1-beta</title>
+    <updated>2026-12-17T22:44:53.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-17T22:44:53.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/lcos"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/lcos.png" alt="LCOS" /&gt;
+&lt;p&gt;LCOS (Lunduke Computer Operating System) is a minimalist desktop Linux distribution based on Devuan and featuring the Xfce desktop. The goal of the project is to develop a usable operating system that does not require any online accounts, age verification or any other form of authentication. It also excludes artificial intelligence (AI) features and utilities written in the Rust programming language. LCOS uses the Calamares system installer, SysV init system, Xlibre display server, the GNOME Office suite (AbiWord and Gnumeric) and Brave Origin as the preferred browser.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/BryanLunduke/LCOS"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://github.com/BryanLunduke/LCOS/releases/download/1.1-Beta-1/lcos-11-beta-1.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/lcos"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:1e67d5ef-c72c-589a-8dc5-c594e452abe7</id>
+    <title>LumaOS 26.10-3</title>
+    <updated>2026-12-17T20:11:21.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-17T20:11:21.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/lumaos"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/lumaos.png" alt="LumaOS" /&gt;
+&lt;p&gt;LumaOS is a desktop Linux distribution based on Ubuntu and featuring the niri Wayland compositor. It is distributed as a minimalist live image, with a carefully designed dark theme, a curated selection of desktop tools, an application installer called Luma Store, the Foot terminal, and the Calamares system installer. The distribution also supports installing Flatpak packages. LumaOS is designed for users who prefer a scrollable tiling window management workflow on their desktop.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://lumaoslinux.org/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://repo.lumaoslinux.org/releases/lumaos-26.10-3.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/lumaos"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:8f6346c6-ab76-5d9a-b556-11eea84943b4</id>
+    <title>BunsenLabs carbon-2</title>
+    <updated>2026-12-17T11:08:16.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-17T11:08:16.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/bunsenlabs"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/bunsenlabs.png" alt="BunsenLabs" /&gt;
+&lt;p&gt;BunsenLabs Linux is a distribution offering a light-weight and easily customizable Openbox desktop. The BunsenLabs distribution is based on Debian's Stable branch and is a community continuation of the CrunchBang Linux distribution.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.bunsenlabs.org/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://ddl.bunsenlabs.org/ddl/carbon-2-261216-amd64.hybrid.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/bunsenlabs"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:ece3bdc7-64f9-5181-8dd5-46b7c1b1800b</id>
+    <title>AnduinOS 2.1.1</title>
+    <updated>2026-12-17T08:12:18.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-17T08:12:18.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/anduin"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/anduin.png" alt="AnduinOS" /&gt;
+&lt;p&gt;AnduinOS is an Ubuntu-based distribution which provides a GNOME desktop which has been themed and styled to resemble Windows 11. The project provides a smaller ISO file than its parent with each supported language split into a separate ISO. Snap support, which is included in Ubuntu, has been removed from AnduinOS.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.anduinos.com/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://cf.anduinos.com/AnduinOS-2.1.1-amd64.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/anduin"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:1570c08e-d6f8-5f14-bb18-c32f284d4639</id>
+    <title>Mint 27</title>
+    <updated>2026-12-17T02:18:47.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-17T02:18:47.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/mint"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/mint.png" alt="Mint" /&gt;
+&lt;p&gt;Linux Mint is an Ubuntu-based distribution whose goal is to provide a classic desktop experience with many convenient, custom tools and optional out-of-the-box multimedia support. It also adds a custom desktop and menus, several unique configuration tools, and a web-based package installation interface. Linux Mint is compatible with Ubuntu software repositories. Besides its Ubuntu-based flavour, the project also produces a separate "Debian" edition (called LMDE), based on the latest stable Debian version.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://linuxmint.com/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://mirror.rackspace.com/linuxmint/iso/stable/27/linuxmint-27-cinnamon-64bit.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/mint"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:83ea567b-4cbe-5ac7-abf7-3f9802efa422</id>
+    <title>CAINE 15.0</title>
+    <updated>2026-12-16T14:06:18.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-16T14:06:18.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/caine"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/caine.png" alt="CAINE" /&gt;
+&lt;p&gt;CAINE (Computer Aided INvestigative Environment) is an Ubuntu-based GNU/Linux live distribution created as a project of digital forensics. It offers a complete forensic environment that is organised to integrate existing software tools as software modules and to provide a friendly graphical interface. The main design objectives that CAINE aims to guarantee are: an interoperable environment that supports the digital investigator during the four phases of the digital investigation, a user-friendly graphical interface, and a semi-automated compilation of the final report.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.caine-live.net/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://www.caine-live.net/Downloads/caine15lumen.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/caine"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:a94d805c-9a5a-5626-b1cc-19ddb3f47eac</id>
+    <title>AI-2 20261215</title>
+    <updated>2026-12-15T15:59:15.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-15T15:59:15.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/ai2"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/ai2.png" alt="AI-2" /&gt;
+&lt;p&gt;AI-2 is a minimalist desktop Linux distribution providing a local artificial intelligence (AI) assistant. It is based on Artix Linux, an Arch-derived distribution without the systemd init suite, and uses the Xfce desktop. At first login, a setup wizard detects the user's hardware, assigns a capability tier, installs the matching llama.cpp build (an app that runs the latest open model), downloads a fitting model and calculates an AI score that decides which large language models are recommended. The distribution also provides a custom AI-2 Chat application, available in the menu, that opens a chat page in the web browser; it uses an OpenAI-compatible API on localhost, so no data leave the user's computers.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/ProWoos-Devs/ai-2"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://sourceforge.net/projects/ai-2/files/iso-20261215/ai-2-x86_64.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/ai2"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+</feed>
