@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>urn:uuid:60fcec81-1a25-59cc-88a6-c692eb1b80be</id>
+  <title>All Items — Feeds</title>
+  <updated>2026-12-26T05:48:46.000Z</updated>
+  <author>
+    <name>Feeds</name>
+  </author>
+  <generator uri="https://github.com/llun/feeds">FeedsFetcher</generator>
+  <link rel="self" type="application/atom+xml" href="https://feed.osowoso.org/feeds/all.xml"/>
+  <link rel="alternate" type="text/html" href="https://feed.osowoso.org/"/>
+  <subtitle>All distinct items currently stored by the app</subtitle>
+  <icon>https://feed.osowoso.org/favicon.ico</icon>
+  <entry>
+    <id>urn:uuid:a0e0456b-c441-55c4-b2a6-696b01137248</id>
+    <title>Shanios 2026.12.26</title>
+    <updated>2026-12-26T05:48:46.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-26T05:48:46.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/shanios"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/shanios.png" alt="Shanios" /&gt;
+&lt;p&gt;Shanios is an immutable desktop Linux distribution based on Arch Linux. It provides optimised builds of the GNOME and KDE Plasma desktop environments. Like most immutable Linux systems, Shanios features rollbacks for instant system recovery, atomic updates through a custom deployment tool called shani-deploy, and Flatpak integration. The distribution's other main features include a blue-green deployment strategy using Btrfs subvolumes, preservation of system integrity with a read-only root partition, and enhanced security through AppArmor profiles, firewalld configurations, and full-disk encryption.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://shani.dev/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://sourceforge.net/projects/shanios/files/niri/20261226/signed_shanios-niri-2026.12.26-x86_64.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/shanios"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:0e7c8c95-6847-51b9-9918-ce1d4da69e2a</id>
+    <title>Maze 2026.12.26</title>
+    <updated>2026-12-26T00:49:02.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-26T00:49:02.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/maze"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/maze.png" alt="Maze" /&gt;
+&lt;p&gt;Maze Linux is an Arch-based Linux distribution focused on security, privacy and artificial intelligence (AI). It ships a customised and hardened KDE Plasma desktop with defensive and anonymity tools installed and pre-configured. The distribution includes a custom Maze control center for configuring various security, privacy, networking, artificial intelligence, hardening and maintenance options. Some of the other interesting utilities included in Maze Linux are: Maze AI (a local AI assistant), Maze Guard (a per-application outbound firewall), QLAM (an antivirus program), Entropy Shield (a one-click anonymity layer), Maze Cloak (a MAC address randomizer), Haze (a serverless messenger over the Tor protocol), HazeDrop (an anonymous file drop) and Maze Connect (a tool to control the desktop from an Android device).&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://mazelinux.com.tr/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://r2.mazelinux.com.tr/mazelinux-2026.12.26-x86_64.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/maze"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:db1e3931-c811-554f-99eb-d337a2d742b3</id>
+    <title>Tiny Hat 1.0.12</title>
+    <updated>2026-12-25T19:06:15.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-25T19:06:15.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/tinyhat"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/tinyhat.png" alt="Tiny Hat" /&gt;
+&lt;p&gt;Tiny Hat is an Arch-based Linux distribution featuring the lightweight dwl Wayland compositor. It is designed for playing (and developing) retro games, including DOS, SNES, C64, NES, TIC80, ZX Spectrum and Sega games. It can be installed on old personal computers with as little as 512 MB of memory, but it also available for modern 64-bit systems and Raspberry Pi single-board computers. The distribution comes with a few small games, an easy way to install and run more games, and several example programs for getting into retro game development.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://roboticoverlords.org/tinyhat/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://github.com/xyproto/tinyhat/releases/download/v1.0.12/tinyhat-x86_64-1.0.12.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/tinyhat"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:8ed28b18-579c-556b-b812-f3810e255e8e</id>
+    <title>PantherX 86qmc6</title>
+    <updated>2026-12-25T17:25:18.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-25T17:25:18.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/pantherx"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/pantherx.png" alt="PantherX" /&gt;
+&lt;p&gt;PantherX OS is a Linux distribution based on Guix System, a Linux-based operating system built around the GNU Guix package manager. It boots into a text-mode Guix Install program which guides the user through the installation process. The installer offers a choice of several desktop environments and window managers, including GNOME, Xfce, KDE Plasma, MATE, IceWM, Openbox, Awesome, i3 and Ratpoison. It also offers a built-in safety feature that can restore a previous system state in case of a problem. The distribution's goal is to provide a reliable, rolling-release and flexible platform for general computing work and entertainment.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.pantherx.org/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://temp.pantherx.org/86qmc6w1rn47g4l12w1fn32dy0fg3a6v-image.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/pantherx"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:5db59281-85a9-5321-8676-a725bc37b9c4</id>
+    <title>Coyote 4.0.202</title>
+    <updated>2026-12-25T15:29:19.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-25T15:29:19.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/coyote"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/coyote.png" alt="Coyote" /&gt;
+&lt;p&gt;Coyote Linux is a security-centric distribution of Linux designed to provide firewall, VPN, IP routing and related services. It is built on Alpine Linux with an immutable firmware architecture and safe rollback capability. The product's other interesting features include separation of configuration files from the system image, minimal attack surface through reduced footprint, appliance-style deployment and upgrades, and Ed25519 firmware signature verification. The Coyote Linux project has been providing firewall and router solutions since 2000 when its early firewall releases were designed to fit on a single floppy disk.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.coyotelinux.com/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://sourceforge.net/projects/coyotelinux/files/Coyote%20Linux%204.00/Beta1/coyote-installer-4.0.202.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/coyote"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:5b9ef8a9-7d71-5f12-9be5-a131fcb95758</id>
+    <title>NagisinnraLinux 1.1.4</title>
+    <updated>2026-12-25T09:55:16.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-25T09:55:16.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/nagisinnra"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/nagisinnra.png" alt="NagisinnraLinux" /&gt;
+&lt;p&gt;NagisinnraLinux is a Japanese Linux distribution based on Debian's "Stable" branch. Featuring a lightweight Xfce desktop, it is specifically designed to revive older hardware and provide a snappy and minimal, yet fully functional desktop environment for daily use. The distribution's main features include out-of-the-box support for the Japanese language, advanced memory optimisation, use of zram compression to guarantee smooth multitasking, and removal of unnecessary and redundant services to maximise battery life and CPU responsiveness.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://nagisinnra.f5.si/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://sourceforge.net/projects/nagisinnralinux/files/NagisinnraLinux-v1.1.4.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/nagisinnra"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:ae37ae1e-b573-5cdb-8e55-e35e5dd7b768</id>
+    <title>OnixOS 2612</title>
+    <updated>2026-12-25T02:19:00.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-25T02:19:00.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/onixos"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/onixos.png" alt="OnixOS" /&gt;
+&lt;p&gt;OnixOS is a rolling-release distribution based on Arch Linux and targeted primarily at Linux developers. Its main feature is the inclusion of O Language, a system-level functional programming language developed specifically for OnixOS. It also offers a curated set of developer tools. OnixOS offers various flavours of the product, including variants with GNOME or Xfce desktops, as well as a "Core" edition with no graphical user interface.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://onix-project.com/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://sourceforge.net/projects/onixos/files/Release/2612-ELTS/gnome/x86_64/onix-gnome-x86_64-2612-ELTS.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/onixos"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:294d2562-12fa-5f13-a3ac-1d110045f133</id>
+    <title>StormOS 2026.12</title>
+    <updated>2026-12-25T01:13:55.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-25T01:13:55.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/stormos"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/stormos.png" alt="StormOS" /&gt;
+&lt;p&gt;StormOS is a desktop-oriented Linux distribution based on Arch Linux. The project's goal is to build an operating system which is easy-to-install, beginner-friendly and usable out of the box in order to attract new users over to the world of Arch Linux.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://techcafe757.wixsite.com/storm-os"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://sourceforge.net/projects/hackman-linux/files/2026/KDE/StormOS-KDE-2026.12-x86_64.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/stormos"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:155318d1-c7c3-5893-b050-0cc1a87b9919</id>
+    <title>Salix 2026.12</title>
+    <updated>2026-12-24T23:32:21.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-24T23:32:21.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/salix"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/salix.png" alt="Salix" /&gt;
+&lt;p&gt;Salix is a Slackware-based Linux distribution that is simple, fast, easy to use and compatible with Slackware Linux. Optimised for desktop use, Salix OS features one application per task, custom package repositories, advanced package management with dependency support, localised system administration tools and innovative artwork.&lt;/p&gt;
+&lt;p&gt;&lt;a href="http://www.salixos.org/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://sourceforge.net/projects/salix/files/15.0/salix64-xfce-2026.12.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/salix"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:c919f15d-b735-5dcf-ba45-46ea9dc1242c</id>
+    <title>Abora 4.2.5</title>
+    <updated>2026-12-24T22:12:27.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-24T22:12:27.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/abora"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/abora.png" alt="Abora" /&gt;
+&lt;p&gt;Abora OS is a general-purpose Linux distribution based on NixOS. It boots into a text-mode installation wizard that offers the user various options, including a choice of over 20 desktop environments, window managers and Wayland compositors, as well as several application bundles for a range of use cases. Some of the distribution's other features include out-of-the-box support for flatpak packages, Limine bootloader, command-line system management layer called ANIX, application management layer called TinyPM, and several custom Abora system management tools.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.aboraos.org/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://github.com/AnimatedGTVR/Abora-OS/releases/download/v4.2.5/abora-2026.12.23-x86_64-v4.2.5.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/abora"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:471e6205-e89d-59a4-bb64-8e36637f02da</id>
+    <title>Ezarcher 2612-1</title>
+    <updated>2026-12-24T21:08:42.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-24T21:08:42.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/ezarcher"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/ezarcher.png" alt="Ezarcher" /&gt;
+&lt;p&gt;Ezarcher is a set of Arch-based live Linux distribution with a number of popular desktops, including Cinnamon, GNOME, KDE Plasma, LXQt, MATE and Xfce. All desktop environments are provided in their default upstream state, without any customisations. The distribution can be installed to a hard disk using either the text-mode "archinstall" method or the graphical Calamares system installer. Unlike Arch Linux which generally deploys the latest stable kernel, Ezarcher runs exclusively on the long-term supported variant of the Linux kernel. Besides the distribution, the project also offers build templates to guide users to customise and re-build their own live medium with one of the desktop environments on offer.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://ezarch.sourceforge.io/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://sourceforge.net/projects/ezarch/files/ISO-2612-1/ezarcher-cinn-2612-1.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/ezarcher"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:5e6e5888-7df2-574d-b1a4-a9079b097ba7</id>
+    <title>KinetixOS 2.0.0</title>
+    <updated>2026-12-24T09:58:10.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2026-12-24T09:58:10.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/kinetixos"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/kinetixos.png" alt="KinetixOS" /&gt;
+&lt;p&gt;KinetixOS is a lightweight Fedora-based Linux distribution featuring a customised dwm window manager on the X11 display server. It boots directly into the Anaconda system installer without offering a "live" mode. Once installed, the distribution's desktop provides automatic window arrangement, extensive keyboard shortcuts, a control centre, and a settings app for a fluid workflow that does not require file editing. KinetixOS uses the Quickshell shell to build various desktop components, such as application launcher, system tray, and notification centre. Some of its default applications include Brave Origin web browser, Thunar file manager, Alacritty terminal, Celluloid and mpv media players, and sxiv image viewer.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/Dexmodzz/KinetixOS"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://github.com/Dexmodzz/KinetixOS/releases/download/v2.0.0/kinetixos.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/kinetixos"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+</feed>
