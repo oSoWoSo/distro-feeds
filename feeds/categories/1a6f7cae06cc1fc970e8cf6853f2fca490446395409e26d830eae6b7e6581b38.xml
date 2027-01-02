@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>urn:uuid:74eb1bff-5f01-5348-b735-10ba193f7e3e</id>
+  <title>Releases — Feeds</title>
+  <updated>2027-01-02T16:30:49.000Z</updated>
+  <author>
+    <name>Feeds</name>
+  </author>
+  <generator uri="https://github.com/llun/feeds">FeedsFetcher</generator>
+  <link rel="self" type="application/atom+xml" href="https://feed.osowoso.org/feeds/categories/1a6f7cae06cc1fc970e8cf6853f2fca490446395409e26d830eae6b7e6581b38.xml"/>
+  <link rel="alternate" type="text/html" href="https://feed.osowoso.org/"/>
+  <subtitle>Distinct stored items belonging to Releases</subtitle>
+  <icon>https://feed.osowoso.org/favicon.ico</icon>
+  <entry>
+    <id>urn:uuid:8559ec1b-27b3-506d-bc9f-ef7a9df5b7a6</id>
+    <title>Cutefish 20270102</title>
+    <updated>2027-01-02T16:30:49.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2027-01-02T16:30:49.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/cutefish"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/cutefish.png" alt="Cutefish" /&gt;
+&lt;p&gt;Cutefish is a desktop Linux distribution based on Debian's stable branch and featuring a custom Wayland compositor that bears the same name. It was originally launched in 2021 as CutefishOS, but its development was later abandoned before it was relaunched in November 2026 under its current name. The Cutefish compositor provides a desktop layout similar to the one used by MacOS and it ships with several native applications built with Cutefish Toolkit, including Files, Terminal, Settings, Calendar, System Monitor, Text Editor, Video Player and Screenshot. Cutefish is distributed as a live ISO image for both x86_64 and AArch64 computers, but it's also available as a DEB package compatible with the latest Debian stable release.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://cutefish.org/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://download.cutefish.org/iso/nightly/cutefish-1.0-nightly-20270102-1202-amd64.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/cutefish"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:94e32dca-576c-5fe1-b3db-0f6841b6abab</id>
+    <title>KolibriOS 27.01</title>
+    <updated>2027-01-02T12:35:05.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2027-01-02T12:35:05.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/kolibri"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/kolibri.png" alt="KolibriOS" /&gt;
+&lt;p&gt;KolibriOS is a tiny open-source operating system with a monolithic preemptive kernel and video drivers for 32-bit x86 architecture computers. KolibriOS is a fork of MenuetOS, written entirely in FASM (assembly language). However, C, C++, Free Pascal, Forth, among other high-level languages and compilers, can also be used in application development. KolibriOS features a rich set of applications that include a word processor, image viewer, graphical editor, web browser, and over 30 games.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://kolibrios.org/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://builds.kolibrios.org/releases/27.01/en_US/kolibrios-27.01-en_US.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/kolibri"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:072e77de-b7a2-5026-a048-ea2d48d79c1c</id>
+    <title>PikaOS 2027.01.02</title>
+    <updated>2027-01-02T11:35:30.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2027-01-02T11:35:30.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/pikaos"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/pikaos.png" alt="PikaOS" /&gt;
+&lt;p&gt;PikaOS Linux is a Linux distribution based on Debian's cutting-edge "Unstable" branch, optimised for gaming. It is designed to provide out-of-the-box gaming experience, excellent performance with up-to-date drivers and custom-tweaked Linux kernel, and a choice of GNOME or KDE Plasma desktops, with separate editions that use the Hyprland Wayland compositor.&lt;/p&gt;
+&lt;p&gt;&lt;a href="http://pika-os.com/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://iso.pika-os.com/PikaOS-Nest-Full-4.0-amd64-v3-27.01.02-70.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/pikaos"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:da646b57-5718-588e-a154-107cbbd39c51</id>
+    <title>KibaOS 924</title>
+    <updated>2027-01-02T10:19:23.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2027-01-02T10:19:23.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/kibaos"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/kibaos.png" alt="KibaOS" /&gt;
+&lt;p&gt;KibaOS is a minimalist and lightweight desktop Linux distribution and live image based on Arch Linux and featuring a customised Budgie desktop. In its default state it contains a very limited set of applications. The distribution can be installed to a hard disk using the a custom-built graphical system installer. The goal of KibaOS is to provide a clean, modern and visually consistent out-of-the-box experience without requiring any post-install configuration.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://kibaos.com/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://sourceforge.net/projects/kibaos/files/x86_64/kibaos-v924.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/kibaos"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:48d41391-d10f-5b66-8bf1-15394a965869</id>
+    <title>XBian 2027.01.01</title>
+    <updated>2027-01-02T09:19:59.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2027-01-02T09:19:59.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/xbian"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/xbian.png" alt="XBian" /&gt;
+&lt;p&gt;XBian is a small, fast and lightweight media centre Linux distribution for the Raspberry Pi range of single-board computers. It is based on a minimal Debian and it boots into a customised Kodi media centre. Besides the standard Kodi configuration module, Xbian provides a custom application for configuring services, package installations, updates, system backups, and user interface preferences. The distribution uses the Btrfs filesystem.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://xbian.org/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://sourceforge.net/projects/xbian/files/release/XBian_2027.01.01_rpi5.img.gz"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/xbian"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:0cf169e8-7e0a-5e75-a2d3-0c76f58dd467</id>
+    <title>SolydXK 13_202701</title>
+    <updated>2027-01-02T08:16:45.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2027-01-02T08:16:45.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/solydxk"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/solydxk.png" alt="SolydXK" /&gt;
+&lt;p&gt;SolydX and SolydK are Debian-based distributions with the Xfce and KDE desktops respectively. SolydXK aims to be simple to use, providing an environment that is both stable and secure. SolydXK is an open-source alternative for small businesses, non-profit organisations and home users. The project started as an unofficial variant of Linux Mint's "Debian" edition with KDE as the default desktop, but it was later given its own identity as SolydK. SolydX was added after Linux Mint dropped its Debian-based flavour that used the Xfce desktop. The project also has a rolling release branch, called Enthusiast's Editions, which used Debian Testing as a base.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://solydxk.com/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://downloads.solydxk.com/nightly/solydx_13_64_202701.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/solydxk"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:ff5f0c3e-c8b4-5018-8575-7337643d2059</id>
+    <title>Pentoo 2027.0</title>
+    <updated>2027-01-02T07:13:59.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2027-01-02T07:13:59.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/pentoo"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/pentoo.png" alt="Pentoo" /&gt;
+&lt;p&gt;Pentoo is a Gentoo-based Linux live CD with a selection of applications and tools designed to perform penetration testing.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.pentoo.ch/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://www.pentoo.ch/isos/Release/Pentoo_Full_amd64_hardened/pentoo-full-amd64-hardened-2027.0_p20270101.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/pentoo"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:b67bc2e3-e4b4-560f-8642-7fef4a0940af</id>
+    <title>HardenedBSD 15-build-26</title>
+    <updated>2027-01-02T06:11:07.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2027-01-02T06:11:07.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/hardenedbsd"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/hardenedbsd.png" alt="HardenedBSD" /&gt;
+&lt;p&gt;Founded in 2014 by Oliver Pinter and Shawn Webb, HardenedBSD is a security-enhanced fork of FreeBSD. The HardenedBSD Project is implementing many exploit mitigation and security technologies on top of FreeBSD. The project started with Address Space Layout Randomization (ASLR) as an initial focal point and is now implementing further exploit mitigation techniques.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hardenedbsd.org/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://installers.hardenedbsd.org/pub/15-stable/amd64/amd64/installer/build-26/disc1.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/hardenedbsd"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:7bb20106-abd9-5e0a-b388-106e486b9e9a</id>
+    <title>B1ackOS 2027.01.01</title>
+    <updated>2027-01-02T05:05:48.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2027-01-02T05:05:48.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/b1ackos"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/b1ackos.png" alt="B1ackOS" /&gt;
+&lt;p&gt;B1ackOS is a rolling-release Linux distribution based on Debian's "Unstable" branch. It offers editions with or without the X Window System, with the former featuring the Cinnamon desktop environment. The distribution is designed with privacy and personal information protection in mind and it also includes some tools for penetration and security testing to help assessing the system's security. B1ackOS can be installed to a hard disk using either the standard Debian Installer or the Calamares installation program directly from the live environment.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://os.b1ack.net/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://os.b1ack.net/iso/B1ackOS-2027.01.01-amd64.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/b1ackos"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:0032d964-2176-5394-848b-1cee63404865</id>
+    <title>MocaccinoOS 27.01</title>
+    <updated>2027-01-02T04:03:30.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2027-01-02T04:03:30.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/mocaccinoos"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/mocaccinoos.png" alt="MocaccinoOS" /&gt;
+&lt;p&gt;MocaccinoOS is an independently-developed Linux distribution that has its origins in source-based Gentoo Linux and Sabayon Linux. It uses a custom-built package manager called "Luet", which acts as a front-end for container-based software. The distribution's main features are minimalism and small footprint, ease of use, native vanilla Linux kernels, and support for most important cloud technologies. MocaccinoOS is offered in several variants, including live images with GNOME, KDE Plasma, MATE and Xfce desktops, as well as command-line-only "Minimal Desktop" edition.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.mocaccino.org/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://sourceforge.net/projects/mocaccino/files/v27.01/MocaccinoOS-GNOME-0.20270101.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/mocaccinoos"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:fa80051b-2a2b-5870-a180-c0b58cdde742</id>
+    <title>Parted Magic 27.01</title>
+    <updated>2027-01-02T03:00:35.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2027-01-02T03:00:35.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/partedmagic"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/partedmagic.png" alt="Parted Magic" /&gt;
+&lt;p&gt;Parted Magic is a live image with its elemental purpose being to partition hard drives. Although GParted and Parted are the main programs, the live medium also offers other applications, such as Partition Image, TestDisk, fdisk, sfdisk, dd, ddrescue and others. In August 2013 the distribution became a commercial product based on Slackware Linux. Since January 2027 it is available as a free Ubuntu-based variant, downloadable from the project's public repository at SourceForge.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://sourceforge.net/projects/partedmagic/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://sourceforge.net/projects/partedmagic/files/27.01/partedmagic-free-27.01-amd64.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/partedmagic"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:b7e328ec-8c4b-581e-bfa8-b05450fd445a</id>
+    <title>Linux Schools 16.0.1</title>
+    <updated>2027-01-02T01:58:23.000Z</updated>
+    <author>
+      <name>Releases</name>
+    </author>
+    <published>2027-01-02T01:58:23.000Z</published>
+    <link rel="alternate" href="https://distrowatch.com/linuxschools"/>
+    <category term="Releases"/>
+    <content type="html">&lt;img src="https://distrowatch.com/images/icon-small/linuxschools.png" alt="Linux Schools" /&gt;
+&lt;p&gt;Linux Schools (formerly Karoshi) is a free and open-source school server operating system based on Ubuntu. It provides a simple graphical interface that allows for quick installation, setup and maintenance of a network.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.linuxschools.com/"&gt;Homepage&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://sourceforge.net/projects/karoshi/files/linuxschools-server-v16/linuxschools-server-v16.0.1-amd64.iso"&gt;ISO&lt;/a&gt;&lt;br /&gt;
+&lt;a href="https://distrowatch.com/linuxschools"&gt;DistroWatch&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>Releases</title>
+      <link rel="self" href="https://raw.githubusercontent.com/oSoWoSo/distro-feeds/public/releases.xml"/>
+      <link rel="alternate" href="https://feed.osowoso.org/releases.html"/>
+    </source>
+  </entry>
+</feed>
